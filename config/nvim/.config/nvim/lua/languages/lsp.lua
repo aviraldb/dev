@@ -1,4 +1,4 @@
-local tools = require("core.langSpecs")
+local tools = require("languages.tools")
 
 require("conform").setup({
     formatters_by_ft = tools.formatters,

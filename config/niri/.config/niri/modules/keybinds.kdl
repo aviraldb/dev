@@ -5,6 +5,7 @@ binds {
 
     // Applications
     Mod+Return hotkey-overlay-title="Open a Terminal" { spawn "ghostty"; }
+    Mod+Shift+Return hotkey-overlay-title="Open a Terminal (Private)" { spawn-sh "ghostty -e fish --private"; }
     Mod+Space hotkey-overlay-title="Run an Application" { spawn-sh "pgrep fuzzel >/dev/null 2>&1 && killall fuzzel || fuzzel"; }
     Mod+E hotkey-overlay-title="Open File Browser" { spawn-sh "ghostty -e yazi"; }
 

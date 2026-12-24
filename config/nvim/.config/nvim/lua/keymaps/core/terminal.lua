@@ -1,6 +1,10 @@
 -- Terminal related functionality
 
 vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Terminal to normal mode" })
+vim.keymap.set('t', '<M-h>', [[<C-\><C-n><C-w>h]])
+vim.keymap.set('t', '<M-j>', [[<C-\><C-n><C-w>j]])
+vim.keymap.set('t', '<M-k>', [[<C-\><C-n><C-w>k]])
+vim.keymap.set('t', '<M-l>', [[<C-\><C-n><C-w>l]])
 
 vim.keymap.set("n", "<leader>ht", function()
     vim.cmd("botright split")

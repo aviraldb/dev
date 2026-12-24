@@ -12,7 +12,7 @@ font-family             = FiraCode Nerd Font Mono
 font-family-bold        = FiraCode Nerd Font Mono Bold
 font-family-italic      = FiraCode Nerd Font Mono Italic
 font-family-bold-italic = FiraCode Nerd Font Mono Bold Italic
-font-size = 15
+font-size               = 16
 
 window-padding-balance  = true
 window-step-resize      = true

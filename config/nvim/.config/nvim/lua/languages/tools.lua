@@ -6,12 +6,12 @@ M.servers = {
     "clangd",        -- c, cpp
     "rust_analyzer", -- rust
     "gopls",         -- go
-    "org",           -- org
     "qmlls",         -- qml
+    "pyright",       -- python
     "nil",           -- nix
     "expert",        -- elixir
     "taplo",         -- TOML
-    "ymlls",         -- YAML
+    "yamlls",        -- YAML
 }
 
 -- Treesitter parsers
@@ -71,6 +71,7 @@ M.packages = {
     "nil",
     "taplo",
     "yaml-language-server",
+    "pyright",
     -- formatters
     "clang-format",
     "gofumpt",

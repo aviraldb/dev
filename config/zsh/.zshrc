@@ -14,3 +14,5 @@ source "$ZDOTDIR/options.zsh"
 source "$SECRETS_DIR/zsh/env.zsh"
 
 source "$ZDOTDIR/shellIntegration.zsh" # last
+
+. "$HOME/.local/share/../bin/env"

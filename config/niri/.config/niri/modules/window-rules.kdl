@@ -5,6 +5,7 @@
 window-rule {
     match app-id=r#"^Minecraft$"#
     match app-id=r#"^zen$"#
+    match app-id=r#"^librewolf$"#
     match app-id=r#"^zen-browser$"#
 
     match title=r#"^Minecraft.*"#

@@ -1,6 +1,6 @@
 
 window-rule {
-    opacity 0.95
+    opacity 0.98
     background-effect { blur true; }
     draw-border-with-background false
     geometry-corner-radius 10

@@ -13,8 +13,7 @@ require("core.lazy").boot()
 require("core.lazy").setup()
 
 -- Setting up LSP Support
-require("core.lang.lsp")
-require("core.lang.mason")
+require("languages")
 
 -- Setting up Keymaps
 require("keymaps")

@@ -1,4 +1,4 @@
-local packages = require("core.langSpecs").packages
+local packages = require("languages.tools").packages
 
 local registry = require("mason-registry")
 registry.refresh(function()
